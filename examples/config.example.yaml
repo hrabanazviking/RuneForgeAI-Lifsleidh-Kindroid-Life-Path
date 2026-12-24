@@ -1,0 +1,56 @@
+# Lífsleið — example configuration (REDACTED)
+#
+# Copy to your own config location and fill in locally. Never commit a real
+# configuration: credentials are referenced by environment variable or secret
+# store only, and real endpoints, account IDs and paths stay on your machine.
+# This example contains no secrets and no real service addresses.
+
+server:
+  # Bind locally by default. Private remote access belongs behind an
+  # authenticated reverse proxy or Tailscale Serve — never a public listener.
+  bind: "localhost"
+  port: 8780                      # choose your own; must not collide locally
+  data_root: "/path/to/lifsleidh-data"   # replace; outside the executable dir
+  timezone: "Europe/Oslo"         # the scheduling timezone for daily caps
+
+hugr_gate:
+  # Hugr Gate is MANDATORY — the sole semantic judgment service. There is no
+  # fallback and no substitute. If it is unreachable, judgment-dependent
+  # operations wait; deterministic bookkeeping continues.
+  endpoint: "https://hugr-gate.example.invalid"   # your Hugr Gate service
+  credential_env: "LIFSLEIDH_HUGR_GATE_TOKEN"     # name of env var, not a value
+  policy_version: ""              # filled in by the ADR-002 discovery spike
+
+kindroid:
+  # Documented surfaces only (Apps or REST). The account credential is
+  # account-wide: it is held by the bridge broker alone and never appears in
+  # prompts, worker environments or logs.
+  mode: "apps"                    # "apps" | "rest" | "manual"
+  credential_env: "LIFSLEIDH_KINDROID_KEY"
+  developer_key_env: "LIFSLEIDH_KINDROID_DEV_KEY"   # Apps development, if used
+
+auxiliary:
+  # Pluggable inference. Default model: Gemma 4 E2B instruction-tuned.
+  # Local first; cloud is OFF unless explicitly enabled per identity policy.
+  provider: "ollama"              # ollama | openai-compatible | openrouter
+  model: "gemma-4-e2b-it"         # exact revision is pinned after ADR-009
+  endpoint: "http://localhost:11434"   # example for a local provider only
+  credential_env: ""              # only for providers that need one
+  max_generated_tokens_per_step: 2048
+  soft_step_timeout_seconds: 120
+  max_steps_per_project: 32
+
+scheduler:
+  daily_release_cap_per_character: 1     # hard default ceiling; zero is fine
+  backend_cooldown_seconds: 60           # minimum rest after each step
+  max_active_steps_per_backend: 1
+  opportunity_per_character_per_day: 1   # suggested upper default
+
+storage:
+  database: "lifsleidh.sqlite"    # local disk only; never a network share
+  retention:
+    raw_events_days: 90           # every class is independently configurable
+    diagnostics_days: 30
+
+sharing:
+  cloud_inference_allowed: false  # per-identity opt-in only; never silent

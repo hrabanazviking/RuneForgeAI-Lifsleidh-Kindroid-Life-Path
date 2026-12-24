@@ -1,0 +1,27 @@
+# Local data and state — never commit runtime data, databases or staging.
+/data/
+lifsleidh.sqlite
+lifsleidh.sqlite-wal
+lifsleidh.sqlite-shm
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+staging/
+exports/
+
+# Secrets and real configuration — only the redacted examples are public.
+.env
+*.env
+config.yaml
+config.yml
+config.toml
+*secret*
+*credential*
+*.key
+*.pem
+
+# Build output
+/bin/
+/dist/
+*.test
+coverage.out
