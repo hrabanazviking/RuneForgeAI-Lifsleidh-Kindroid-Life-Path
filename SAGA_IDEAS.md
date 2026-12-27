@@ -1,0 +1,45 @@
+# Sága's repository improvement ideas
+
+Sága | RuneForgeAI Research Skald
+
+Cumulative daily proposals for this repository only. Source pins indicate the reviewed historical revision where recorded, not the current implementation. These are proposed changes and checks, not evidence that tests ran or changes were made. Empty lists mean no qualifying proposal in that review.
+
+
+## 2026-12-25
+
+Default branch `main` at [`cdf25407b231`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/cdf25407b2315dcfde2e0e55101d356d886c58f5); active.
+
+1. In L001 empty-queue proof, distinguish a scheduler wake from provider calls in a local counter ledger, testing identical idle behavior with 70 identities and 300 identities.
+2. In L002/L003 admission proof, define a non-leading receipt that preserves a decline separately from invalid schema and expired offer; compare three synthetic dispositions without dispatch.
+3. In L007 identity rename proof, retain historical presentation labels in lineage while preserving the stable owner ID; verify the same artifact predates a rename and a subsequent artifact uses the new name.
+4. In L008 timezone update proof, add a recorded effective timezone revision to each release receipt, enabling interpretation of a day boundary after a later configuration change; test two different local-date conversions of one fixture timestamp.
+5. In L010 physical backend cooldown, include a scheduler receipt showing when the earlier operation finished and when the next is eligible, independent of alias strings; verify a fake monotonic clock and a common resource ID.
+6. In L011 unknown finish, explicitly expose operator-visible waiting versus eligible queue state without advancing the cooldown from an assumed completion; use a mocked provider that reconnects and then reports terminal status.
+7. In L015 long artifact workflow, define a versioned manifest of section identities and their staged hashes so a resumed job can verify completed pieces under the same brief; test a three-section fixture with an interrupted second step.
+8. In L017 output kind validation, distinguish file media kind from creative content style; verify a JSON fixture and a Markdown manuscript with the same title do not share the same parser.
+9. In L022 lineage proof, preserve author-role mapping alongside merge ancestry when two derivative copies are combined, and verify a synthetic reader can recover each contribution without treating a worker as the originating character.
+10. In docs/07_DEVELOPMENT_KICKOFF.md proof template, add capability-scope field for mock-only versus live provider evidence; propose manual opt-in private one-to-one synthetic Markdown attachment check after mock slice, with explicit immediate reading, later recall and reattachment controls, without claiming an automated API file route.
+
+
+## 2026-12-26
+
+Default branch `main` at [`cdf25407b231`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/cdf25407b2315dcfde2e0e55101d356d886c58f5); active.
+
+1. Extend L004 to distinguish ten eligible intentions from ten requested deliveries, with a stable per-intention source identity and a single logical release record; check a toy batch of 10 with duplicate intent.
+2. In L005/L006 define how a cancelled FIFO head advances the queue without consuming the day's release allowance; verify later head release after a recorded cancellation rather than a hidden skip.
+3. In L014 make plan breadth and longest-path time separate acceptance dimensions so a wide shallow DAG and a narrow long DAG can be bounded independently; test two equal-node plans with different depth.
+4. In L018 validate not just that a citation resolves but that it supports the attributed passage, with a claim/source binding receipt; compare a real synthetic document with a deliberately mismatched claim.
+5. In L019 define retry counters per parser fault type, retaining failed attempts as diagnostics rather than overwriting the first failure; test malformed JSON followed by invalid schema then a valid response.
+6. In L023 define export-specific receipt and hash while retaining one shared logical release ID, so reformatting does not fabricate a new publication; test Markdown and JSON renditions of the same toy release.
+7. In L025 record the recipient consent revision on an initiated read and recheck it before returning a chunk, making cancellation observable; simulate a consent update between two read requests.
+8. In L029 require a causal feedback event ID and ancestry depth separately from text similarity, so paraphrased discussion cannot create an unbounded document loop; check duplicate event variants against a novel independent intention.
+9. In L035 create a recovery test where durable delivery receipt exists but display index rebuild is incomplete, preserving the daily record while allowing a read-only index repair; exercise a mock restored state without re-dispatching.
+10. In section 1 proof protocol, add explicit test-fixture generator revision and seed alongside commit/OS so real negative cases can be replayed without private inputs; verify two reports with identical inputs have equal fixture digests.
+
+
+## 2026-12-27
+
+Default branch `main` at [`cdf25407b231`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/cdf25407b2315dcfde2e0e55101d356d886c58f5); active.
+
+1. In docs/proofs/README.md, add an evidence artifact manifest schema with proof ID, fixture revision, expected observation and actual status; test that a planned proof lacking a result cannot be marked passed.
+2. In docs/adr/README.md, provide an explicit supersession link field in the decision index, enabling a reader to locate the currently applicable decision without deleting old rationale; check a two-decision synthetic revision chain.
