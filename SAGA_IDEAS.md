@@ -43,3 +43,17 @@ Default branch `main` at [`cdf25407b231`](https://github.com/hrabanazviking/Rune
 
 1. In docs/proofs/README.md, add an evidence artifact manifest schema with proof ID, fixture revision, expected observation and actual status; test that a planned proof lacking a result cannot be marked passed.
 2. In docs/adr/README.md, provide an explicit supersession link field in the decision index, enabling a reader to locate the currently applicable decision without deleting old rationale; check a two-decision synthetic revision chain.
+
+## 2026-12-28
+
+Default branch `main` at [`ac24f3263e46`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/ac24f3263e465be1379e066833fe075d7a6a20fe); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Documentation/research proposal only; checked README or specification at pinned head and cumulative ideas.
+
+1. Design-only: docs/03_ARCHITECTURE_AND_CONTRACTS.md §6 fence admission, bind checkpoint format revision and checkpoint ancestry to claim receipt, so a fresh lease cannot resume incompatible serialized work; use synthetic revisions from the same step and different step.
+2. Design-only: docs/03_ARCHITECTURE_AND_CONTRACTS.md §7 provider interface, define capability snapshot expiration on model revision changes separately from health, so stale context limits do not influence admission; toy provider returns a new revision with a smaller limit.
+3. Design-only: docs/03_ARCHITECTURE_AND_CONTRACTS.md §6 cooldown, state how conservative cooldown timestamps behave across wall-clock rollback and reboot, distinguishing monotonic runtime counters from persisted deadline; model an interrupted job followed by a skewed clock.
+4. Design-only: docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md §1 controlled copies, specify how original lineage survives a recipient-owned derivative without giving author editing rights; synthetic share followed by copy edit verifies independent ownership and immutable reference.
+5. Design-only: docs/03_ARCHITECTURE_AND_CONTRACTS.md §8 SSE/dashboard, define an explicit cursor reset event when retained updates expire rather than fabricating missing events; synthetic event list with a truncated prefix tests reconnect UX.
+
+Limitations: No tests run, no edits. Limited to inspected files and no padding to ten.
