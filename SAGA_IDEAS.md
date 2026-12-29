@@ -57,3 +57,18 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Documentation
 5. Design-only: docs/03_ARCHITECTURE_AND_CONTRACTS.md §8 SSE/dashboard, define an explicit cursor reset event when retained updates expire rather than fabricating missing events; synthetic event list with a truncated prefix tests reconnect UX.
 
 Limitations: No tests run, no edits. Limited to inspected files and no padding to ten.
+
+## 2026-12-29
+
+Default branch `main` at [`99349140bbb0`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/99349140bbb00effa35d19b40ab862dc17501792); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design documents: docs/adr/ADR-009 and ADR-010; no implementation.
+
+1. Design-only: ADR-009, define a per-provider qualification receipt containing tokenizer/template revision alongside model revision, so an adapter update can invalidate older context claims; check a synthetic template change.
+2. Design-only: ADR-009, specify a completion denominator that counts provider timeouts distinctly from invalid task outputs, to compare local and remote qualification; check a synthetic batch covering each outcome.
+3. Design-only: ADR-009, add a forecast-versus-settlement record for metered provider usage and unknown final costs, without silently estimating them as zero; check partial and final synthetic receipts.
+4. Design-only: ADR-010, define the supported-profile proof as an explicit tuple of OS, architecture, binary digest and filesystem semantics, avoiding a Windows proof being extended to another filesystem; validate a toy manifest.
+5. Design-only: ADR-010, specify a recovery rehearsal with restored database and missing referenced content blob to require a failed integrity gate rather than a functional-looking partial restoration; use invented hashes.
+6. Design-only: ADR-010 doctor contract, classify an unavailable optional integration separately from an unverified mandatory prerequisite so install readiness remains truthful; check a miniature capability report.
+
+Limitations: Static proposal-only review; no tests run. Fewer than ten where additional distinct evidence was insufficient.
