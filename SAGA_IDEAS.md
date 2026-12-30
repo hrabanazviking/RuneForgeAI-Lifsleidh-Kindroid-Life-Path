@@ -72,3 +72,38 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Design docume
 6. Design-only: ADR-010 doctor contract, classify an unavailable optional integration separately from an unverified mandatory prerequisite so install readiness remains truthful; check a miniature capability report.
 
 Limitations: Static proposal-only review; no tests run. Fewer than ten where additional distinct evidence was insufficient.
+
+
+## 2026-12-30
+
+Default branch `main` at [`418410bb71c2`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/418410bb71c2892c011500b45ba00d4771c13540); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static pinned-source review of docs/05_SECURITY_AND_OPERATIONS.md; docs/03_ARCHITECTURE_AND_CONTRACTS.md (design); README and cumulative dated SAGA_IDEAS.md compared including December 29. No execution. Second sample: docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md. Compared prior ledger for these symbols.
+
+1. **docs/05_SECURITY_AND_OPERATIONS.md §3** — For read-only research capability, specify redirect target reauthorization before fetching new origin.
+   - Payoff: Keep source policy consistent.
+   - Check: Synthetic redirect from permitted to not-permitted origin.
+2. **docs/05_SECURITY_AND_OPERATIONS.md §5** — Specify backup epoch with a manifest of database snapshot and blobs and explicit incomplete backup state.
+   - Payoff: Rehearse coherent snapshot recovery.
+   - Check: Simulate interrupted manifest publication.
+3. **docs/05_SECURITY_AND_OPERATIONS.md §7** — Define idle CPU measurement denominator as one logical core and report elapsed time and sampled process IDs.
+   - Payoff: Comparable Pi measurements.
+   - Check: Toy CPU-time sample series on differing core counts.
+4. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §7** — Specify adapter result policy for a model-reported successful response with empty output.
+   - Payoff: Avoid releasing empty artifact as success.
+   - Check: Synthetic success with empty output vs intentional empty document.
+5. **docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md §1** — Define stable filename collision resolution independent of case-fold slug collisions while retaining logical identity.
+   - Payoff: Keep portable filenames deterministic.
+   - Check: Synthetic equal slugs generated from distinct titles and identity IDs.
+6. **docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md §2** — Separate syntactically valid media type from declared format mismatch in validator result.
+   - Payoff: Prevent extension-based false readiness.
+   - Check: Markdown bytes labeled JSON vs valid JSON.
+7. **docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md §3** — Require lineage graph validation for missing parent and cyclic ancestry separately.
+   - Payoff: Trace released material without accepting inconsistent histories.
+   - Check: Construct two fabricated version DAGs.
+8. **docs/04_ARTIFACTS_IDENTITY_AND_CULTURE.md §3** — Specify sidecar-attached identity for two artifacts sharing exact content hash but independent creative origins.
+   - Payoff: Dedup storage without conflating authorship.
+   - Check: Two fictional artifact IDs with matching bytes.
+
+Coverage note: Fewer than ten: additional unique proposals not established by sampled source.
+
