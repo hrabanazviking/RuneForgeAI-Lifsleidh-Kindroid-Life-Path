@@ -107,3 +107,28 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Static pinned
 
 Coverage note: Fewer than ten: additional unique proposals not established by sampled source.
 
+
+
+## 2026-12-31
+
+Default branch `main` at [`fad368a63810`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/fad368a638104189f0f20cac9b6a396d9ade9c58); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **docs/06_VALIDATION_AND_BENCHMARKS.md §1** — Record proof-schema version and compatibility of historical receipts
+   - Payoff: Prevents interpreting old evidence with new requirements
+   - Check: Compare v1 receipt and added mandatory field
+2. **docs/06_VALIDATION_AND_BENCHMARKS.md §2 L008** — Add two timezone changes across one release boundary
+   - Payoff: Clarifies persistent daily allowance under consecutive changes
+   - Check: Synthetic UTC schedule changed east then west
+3. **docs/06_VALIDATION_AND_BENCHMARKS.md §4** — Record a provider's observed request limit separately from declared limit
+   - Payoff: Helps identify stale compatibility declarations
+   - Check: Mock adapter declares 4096 but rejects larger than 2048
+4. **docs/01_FOUNDING_CHARTER.md F06** — Define utilization metric based on active execution rather than reserved cooldown
+   - Payoff: Allows fair scheduling measurement without encouraging more work
+   - Check: Synthetic idle/cooldown/active timeline
+5. **docs/07_DEVELOPMENT_KICKOFF.md Proof note template** — Add explicit test environment isolation description to each proof
+   - Payoff: Distinguishes host observation from sandbox simulation
+   - Check: Fixture proof of same feature under mock and isolated process
+
+Coverage note: 5 qualifying public proposals; bounded sample, no code changes or tests executed.
