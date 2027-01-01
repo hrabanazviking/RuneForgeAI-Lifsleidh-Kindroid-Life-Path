@@ -132,3 +132,34 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinne
    - Check: Fixture proof of same feature under mock and isolated process
 
 Coverage note: 5 qualifying public proposals; bounded sample, no code changes or tests executed.
+
+
+## 2027-01-01
+
+Default branch `main` at [`825cbeb0facb`](https://github.com/hrabanazviking/RuneForgeAI-Lifsleidh-Kindroid-Life-Path/tree/825cbeb0facb6829689d0c4cd2f121bcf0c6e1f6); public, active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: bounded pinned-source sample and cumulative idea-ledger comparison. No execution.
+
+1. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §2** — Opaque ID migration: Specify how external identity rebinding after provider migration preserves local character ID and old associations.
+   - Payoff: Prevents lineage splits.
+   - Check: One fictional character re-enrolled with different provider ID..
+2. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Lease attempt lineage: Bind each task checkpoint to persisted worker attempt and parent checkpoint digest.
+   - Payoff: Makes retries attributable.
+   - Check: Expired attempt and new worker both produce synthetic result; only permitted current receipt settles..
+3. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Separate event retention and reading proof: Retain compact proof of actual read after eligible event content expires, without reconstructing lost bytes.
+   - Payoff: Preserves accurate attribution.
+   - Check: Toy retention policy removes source bytes, receipt marks unavailable..
+4. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Backend grouping change: Document migration when two declared backend groups prove to share physical capacity.
+   - Payoff: Prevents double budgeting.
+   - Check: Mock two idle workers and one shared capacity slot..
+5. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Offer expiry semantics: Distinguish late acceptance from active offers; require renewed opportunity rather than resurrecting stale consent.
+   - Payoff: Retains meaningful character choice.
+   - Check: Fictional accepted reply after offer deadline..
+6. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Task graph dependency fanout bounds: Define independent edge, node and depth bounds for compiled DAG.
+   - Payoff: Limits planner-created work amplification.
+   - Check: Synthetic dense DAG within node limit but above edge budget..
+7. **docs/03_ARCHITECTURE_AND_CONTRACTS.md §3** — Release collision accounting: Represent an alternate export failure independently of the logical artifact release count.
+   - Payoff: Keeps daily quota and partial export status distinct.
+   - Check: Markdown succeeds, secondary plain-text render fails..
+
+Coverage note: 7 qualifying public proposals; bounded sample, no code changes or tests executed.
